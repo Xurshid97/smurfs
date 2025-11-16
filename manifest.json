@@ -1,0 +1,22 @@
+{
+  "name": "smurfs",
+  "title": "smurfs",
+  "description": "smurfer",
+  "$schema": "https://json.schemastore.org/youtrack-app.json",
+  "vendor": {
+    "name": "admin",
+    "url": "https://github.com/Xurshid97/smurfs.git"
+  },
+  "icon": "icon.svg",
+  "widgets": [
+
+    {
+      "key": "smurfs",
+      "name": "Smurfs",
+      "indexPath": "smurfs/index.html",
+      "extensionPoint": "MAIN_MENU_ITEM",
+      "iconPath": "smurfs/widget-icon.svg",
+      "description": "main menu item of smurfs"
+    }
+  ]
+}
